@@ -1,0 +1,76 @@
+.courses-section {
+  padding: 100px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.section-subtitle {
+  color: var(--text-secondary);
+}
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.course-card {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.course-card:hover {
+  transform: translateY(-10px);
+}
+
+.course-icon {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.course-title {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.course-desc {
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 30px;
+  flex-grow: 1;
+}
+
+.btn-enroll {
+  background: transparent;
+  color: #fff;
+  border: 1px solid var(--glass-border);
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.course-card:hover .btn-enroll {
+  background: var(--text-primary);
+  color: #000;
+}
+
+/* Glow variations */
+.glow-blue:hover { box-shadow: 0 0 30px rgba(0, 209, 255, 0.2); border-color: var(--accent-blue); }
+.glow-purple:hover { box-shadow: 0 0 30px rgba(157, 0, 255, 0.2); border-color: var(--accent-purple); }
+.glow-magenta:hover { box-shadow: 0 0 30px rgba(255, 0, 229, 0.2); border-color: var(--accent-magenta); }
